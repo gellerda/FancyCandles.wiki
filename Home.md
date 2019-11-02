@@ -1,1 +1,1 @@
-Welcome to the FancyCandles wiki!
+[Full Documentation](https://gellerda.github.io/FancyCandles/articles/overview.html)
