@@ -1,1 +1,1 @@
-[Go to Full Documentation](https://gellerda.github.io/FancyCandles/articles/overview.html)
+[Go to Documentation](https://gellerda.github.io/FancyCandles/articles/overview.html)
